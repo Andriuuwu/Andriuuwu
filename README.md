@@ -27,5 +27,5 @@ Bases de datos, diseño de software y programación de sistemas.
 
 ## Contacto
 
-- LinkedIn: [andres-donoso-847304453](https://www.linkedin.com/in/andres-donoso-847304453/)
+- LinkedIn: [andres-donoso-guerra](https://www.linkedin.com/in/andres-donoso-guerra/)
 - Correo: andres.donoso.guerra@gmail.com
